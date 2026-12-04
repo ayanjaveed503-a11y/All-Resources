@@ -6,7 +6,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Workspace = game:GetService("Workspace")
 
 local LocalPlayer = Players.LocalPlayer
-local LOAD_MESSAGE = "💀AYANUU HUB KA ANTIBANG LOAD KARLIYA BETA AB TERA BANG KAM NI KAREGYA🥱"
+local LOAD_MESSAGE = "💀AYANUU HUB KA TELEPORTERV1 LOAD KARLIYA BETA AB TERA BANG KAM NI KAREGYA🥱"
 
 -- Real Chat Message on Load
 task.spawn(function()
